@@ -1,1 +1,1 @@
-Welcome to the logger wiki!
+Welcome to the Logger wiki!
